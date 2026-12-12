@@ -10,8 +10,9 @@ paths:
 `guides/` holds step-by-step guides. One collapsible sidebar group per core
 feature, one folder per group, one article per job. Plan a section with the
 `ss-guides-architecture` skill; write an article with the
-`ss-guides-article` skill. Copy mechanics are in `help-mdx-copy.md`; tone of
-voice in `teams/marketing/projects/brand-voice/surfaces/help-centre.md`.
+`ss-guides-article` skill. Copy mechanics are in `help-mdx-copy.md`, and the
+click-path phrasings in `help-phrasings.md`. Tone of voice is in
+`teams/marketing/projects/brand-voice/surfaces/help-centre.md`.
 
 - Folder name is the plural UI label in kebab-case (`media-folders`, not
   `photo-folders`). The group name in navigation is the same label in
@@ -35,10 +36,16 @@ you do it), one H2 per job, `## Related`. Open an H2 with one sentence only
 when it tells the reader something the heading doesn't (when in the shoot,
 or why it matters for the client). Otherwise go straight to the steps.
 
+The home page and the Introduction page say what a photographer can do, then
+name the guide to start with.
+
+- Steps: one action per step, at most 5 steps. A single click is one sentence
+  of prose, not a step. The step title names the action, not the place.
 - `<Note>` holds one limit a photographer plans around: how many, how big,
   how often (25 folders per project, 500 photos per batch, 100 MB per file),
   then the way out. Skip field validation such as name length, and safety
-  caps nobody reaches in normal use. Phrasings are in
+  caps nobody reaches in normal use. The limit phrasings are in
+  "Standard phrasings" in
   `teams/marketing/projects/brand-voice/surfaces/help-centre.md`.
 - `<Tip>` only for a shortcut or faster path that exists in code. No other
   callouts.
@@ -47,6 +54,17 @@ or why it matters for the client). Otherwise go straight to the steps.
   mechanical side: frontmatter, step counts, delete `<Warning>`, the
   `## Related` link count, screenshot paths, banned components, word budgets.
   Whether it sounds natural is checked by the `ss-voice-review` skill.
+
+## Where drift starts
+
+Most drift sits in the three lines a writer fills in last: the description,
+the intro, and the sentence under an H2.
+
+- The description is the outcome, not a table of contents.
+- The intro says what the thing is for, not only what it is.
+- An H2 opener earns its place or goes. If the heading already says it, start
+  with the steps.
+- The intro, the H2 opener, and the step don't repeat the same point.
 
 ## Navigation
 

@@ -16,9 +16,9 @@
 
 The reader is a photographer, usually mid-task. These files own the writing, and nothing else restates them:
 
-- Tone of voice (Clear, Calm, Useful): the Shootstack voice in `teams/marketing/projects/brand-voice/` from the workspace root (`../../../../teams/marketing/projects/brand-voice/` from here). Read the core in order, `voice.md`, `tone.md`, `mechanics.md`, then `naming.md`, then the help-centre surface, `surfaces/help-centre.md`, owned by support. The surface is the single definition of what differs here, with examples and the standard phrasings every article reuses; pages for a client follow its "When the reader is a client" section.
-- Copy mechanics (frontmatter, Diamond terminology, bold UI labels, what stays out, components, links): `.agents/rules/help-mdx-copy.md`.
-- Page shape per tab: `help-guides.md`, `help-academy.md`, `help-troubleshooting.md`.
+- Tone of voice (Clear, Calm, Useful): the Shootstack voice in `teams/marketing/projects/brand-voice/` from the workspace root (`../../../../teams/marketing/projects/brand-voice/` from here). Read the core in order, `voice.md`, `tone.md`, `mechanics.md`, then `naming.md`, then the help-centre surface, `surfaces/help-centre.md`, owned by support. The surface is the single definition of what differs here, with examples and the delete and limit phrasings. Pages for a client follow its "When the reader is a client" section.
+- Copy mechanics (frontmatter, Diamond terminology, bold UI labels, what stays out, flow, components, links): `.agents/rules/help-mdx-copy.md`.
+- Page shape per tab: `help-guides.md`, `help-academy.md`, `help-troubleshooting.md`. Click-path phrasings every article reuses: `help-phrasings.md`.
 - Translation: see `.agents/rules/help-translations.md`.
 
 Run the `ss-voice-review` skill on every page you write or rewrite.
@@ -52,6 +52,7 @@ Cursor and Claude Code load these on their own. In Codex, read the rule before w
 - `docs.json`, `config/**/*.json`, `.mintignore`: [`help-config`](.agents/rules/help-config.md). Site configuration conventions: docs.json is a thin shell that $refs config/ for branding, site settings, and navigation
 - `guides/**/*.mdx`, `.agents/skills/ss-guides-architecture/maps/*.md`: [`help-guides`](.agents/rules/help-guides.md). Guides tab conventions: one collapsible sidebar group per core feature, Overview first, step-by-step task articles
 - `index.mdx`, `home.css`, `style.css`, `academy.css`, `search.js`, `sidebar.js`, `snippets/home-content*.jsx`, `locale.js`, `snippets/home-academy.jsx`, `snippets/home-guide-grid.jsx`: [`help-home-theme`](.agents/rules/help-home-theme.md). Home page and theme override conventions: index.mdx custom layout, root CSS overrides, and search.js, sidebar.js and locale.js entry hooks
-- `**/*.mdx`: [`help-mdx-copy`](.agents/rules/help-mdx-copy.md). Copy mechanics for every MDX page in help-centre: frontmatter, terminology, bold labels, what stays out, components, links. Tone of voice is the help-centre surface in the Shootstack voice (teams/marketing/projects/brand-voice/surfaces/h...
+- `**/*.mdx`: [`help-mdx-copy`](.agents/rules/help-mdx-copy.md). Copy mechanics for every MDX page in help-centre: frontmatter, terminology, bold labels, what stays out, flow, components, links. Tone of voice is the help-centre surface in the Shootstack voice (teams/marketing/projects/brand-voice/surf...
+- `guides/**/*.mdx`, `academy/**/*.mdx`, `troubleshooting/**/*.mdx`: [`help-phrasings`](.agents/rules/help-phrasings.md). Standard click-path phrasings for photographer pages in help-centre: where a feature lives, opening a menu, creating, renaming, confirming, acting on a selection, shortcuts, and hand-offs
 - `troubleshooting/**/*.mdx`: [`help-troubleshooting`](.agents/rules/help-troubleshooting.md). Troubleshooting tab conventions: one question per article, answered directly, linking to the Guides steps
 <!-- agent-sync:end -->

@@ -7,7 +7,7 @@ description: Reviews photographer Help Center pages for natural tone and flow be
 
 Every photographer page should sound like the same person: a colleague who knows Shootstack, explaining it to a photographer over their shoulder. Clear, calm, and useful, as the core voice defines them. The writer knows the code, so their own sentences always make sense to them. This review hands the page to a reader who has only the tone guide and the page, then aligns the page with its siblings.
 
-The help-centre voice, `teams/marketing/projects/brand-voice/surfaces/help-centre.md` in the Shootstack workspace, narrows the core voice (`voice.md`, `tone.md`, `mechanics.md`, and `naming.md` in the same folder) for the Help Center. It is the standard for this review and for writing. Read the core files first, then `help-centre.md` in full, including "Flow between sentences and paragraphs": you triage against it; the reader reads with it. Review whole passages as well as individual lines, so an abrupt sentence or paragraph break is visible.
+The help-centre voice, `teams/marketing/projects/brand-voice/surfaces/help-centre.md` in the Shootstack workspace, narrows the core voice (`voice.md`, `tone.md`, `mechanics.md`, and `naming.md` in the same folder) for the Help Center. It is the standard for this review and for writing. Read the core files first, then `help-centre.md` in full. Then read the format rules in this repo that the review checks against: "Flow between sentences and paragraphs" in `.agents/rules/help-mdx-copy.md`, "Where drift starts" in `.agents/rules/help-guides.md`, and the click-path phrasings in `.agents/rules/help-phrasings.md`. You triage against them, and the reader reads with them. Review whole passages as well as individual lines, so an abrupt sentence or paragraph break is visible.
 
 ## Inputs
 
@@ -44,7 +44,7 @@ Reject stylistic swaps that fix nothing. When a finding is right but the rewrite
 
 Do this yourself; the reader does not see other pages.
 
-- Recurring moments use the sentences in `## Standard phrasings`. Photographer pages use the table in `help-centre.md`; client pages use the one in "When the reader is a client". Align any that differ.
+- Recurring moments use the standard phrasings. Photographer pages use the delete and limit phrasings in `## Standard phrasings` in `help-centre.md`, the click paths in `.agents/rules/help-phrasings.md`, and the troubleshooting intro and close in `.agents/rules/help-troubleshooting.md`. Client pages use the table in "When the reader is a client". Align any that differ.
 - Read the section's `overview.mdx` (for an overview, one task article in the same group). Compare intro, H2 openers, and step bodies. If the page is clipped where the sibling explains, or the other way round, move the page toward the guide, not toward the sibling's flaws. Note sibling lines that drift too; fix them only if the user asked for the section.
 
 ### 4. Apply, validate, report
@@ -53,9 +53,21 @@ Apply the accepted rewrites. If a title or description changed, run `npm run syn
 
 Report per page: findings grouped by pillar or check, how many you applied, the before/after of every changed `description` and intro, and any `TODO` you left. Name the diamond-app catalog if `sync-app-help` changed it; engineering owns that repo.
 
+## Reading a page as a reviewer
+
+The reader in step 1 follows this, and so do you when you read a page yourself.
+
+Read the page once as the photographer: mid-task, app open, wants the answer. For a client page, read it as the person who opened the link. Then run `Check your draft` in `voice.md`, with what drifts on this surface in mind:
+
+1. **Clear:** label chains, more than 2 places in the interface in one sentence, sentences that all start the same way.
+2. **Calm:** pasted dialog copy, a warning longer than 2 sentences, the same point in the intro, the H2 opener, and the step.
+3. **Useful:** a bare command where the reason isn't obvious, a description of the screen instead of the next click, a reference fact in place of the action, a limit Note with no way out.
+
+Then compare the description, intro, and H2 openers with "Where drift starts" in `help-guides.md`, and every recurring moment with the standard phrasings. Put 3 sentences from the page next to 3 from a sibling in the same section. If they sound like different writers, move the page toward the voice, not toward the sibling's flaws. Report only lines a photographer would stumble on, or that sound like a different person wrote them.
+
 ## Boundaries
 
 - Voice only. No new sections, steps, screenshots, or links.
 - No fact comes from the reader or from you. Only the page, the code, and the locale strings are sources.
 - Do not touch generated regions (`{/* <name>:start */}` to `{/* <name>:end */}`).
-- Do not edit `help-centre.md` to fit a page. Update it when the user explicitly asks to record a voice preference; otherwise, if a page argues for a new rule, tell the user.
+- Do not edit `help-centre.md` or the format rules to fit a page. Update it when the user explicitly asks to record a voice preference. Otherwise, if a page argues for a new rule, tell the user.

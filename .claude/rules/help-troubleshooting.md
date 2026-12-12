@@ -8,12 +8,24 @@ paths:
 
 `troubleshooting/` holds question-and-answer articles. Each answers one question
 a photographer types into search. Copy mechanics are in `help-mdx-copy.md`.
-Article shape (intro, causes, support close) is the "Error and troubleshooting"
-scenario and the troubleshooting phrasings in
-`teams/marketing/projects/brand-voice/surfaces/help-centre.md`.
+The tone is the "Error and troubleshooting" card in
+`teams/marketing/projects/brand-voice/tone.md` (from the Shootstack workspace
+root).
 
 - `title` is the reader's question, sentence case, ending in `?`.
 - `description` is the one-sentence answer or the cause.
+
+## Article shape
+
+- Open with the most likely check, in the troubleshooting intro below.
+- One `##` per cause, with the fix in 1 to 3 sentences.
+- End with the troubleshooting close below.
+- In a guide, say what the reader sees and what to check, not the error string.
+
+| Use | Phrasing |
+| --- | --- |
+| Troubleshooting intro | `Start by checking <the most likely cause>.` |
+| Troubleshooting close | `If none of these fit, open **Help**, then click **Chat with support**.` |
 
 ## Overview
 

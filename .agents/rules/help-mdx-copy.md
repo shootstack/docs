@@ -1,5 +1,5 @@
 ---
-description: Copy mechanics for every MDX page in help-centre: frontmatter, terminology, bold labels, what stays out, components, links. Tone of voice is the help-centre surface in the Shootstack voice (teams/marketing/projects/brand-voice/surfaces/help-centre.md)
+description: Copy mechanics for every MDX page in help-centre: frontmatter, terminology, bold labels, what stays out, flow, components, links. Tone of voice is the help-centre surface in the Shootstack voice (teams/marketing/projects/brand-voice/surfaces/help-centre.md)
 globs:
   - **/*.mdx
 alwaysApply: false
@@ -14,12 +14,14 @@ pages follow. How a page sounds is defined in
 Every page you write or rewrite gets a voice review: the person runs
 `/ss-voice-review`, or you apply the checks in
 `.agents/skills/ss-voice-review/SKILL.md` yourself. Tab-specific shapes live in
-`help-guides.md`, `help-academy.md`, and `help-troubleshooting.md`.
+`help-guides.md`, `help-academy.md`, and `help-troubleshooting.md`, and the
+click-path phrasings in `help-phrasings.md`.
 
 ## Frontmatter
 
 - `title` is required. `description` is the sidebar tooltip and the search
-  snippet: the outcome in at most 20 words. Wording is in the surface file.
+  snippet: the outcome in at most 20 words, with no bold and no click path.
+  Pattern: `<Verb> <object> <for whom or why>, then <second job> or <third job>.`
 - `sidebarTitle` when the sidebar needs a shorter label (`Overview`, `Status`).
 - `mode: wide` for Academy pages (`sync-academy` sets it); `mode: custom`
   only for the home page.
@@ -34,12 +36,36 @@ Every page you write or rewrite gets a voice review: the person runs
 
 ## What stays out
 
-What to leave out and when to quote UI text are the **Quoting the interface**
-and **Limits** rows in
-`teams/marketing/projects/brand-voice/surfaces/help-centre.md` (from the
-workspace root). State a limit and what to do
-instead, not the error string: `You can copy up to 500 photos at a time. For a
-bigger set, copy it in a few rounds.`
+Quoting the interface: leave out success toasts, statuses, empty-state copy,
+field validation, and verbatim errors. Quote a message only when the reader
+has to recognize it on screen to go on. Which limits go in is the **Limits**
+row in `teams/marketing/projects/brand-voice/surfaces/help-centre.md` (from
+the workspace root). State a limit and what to do instead, not the error
+string: `You can copy up to 500 photos at a time. For a bigger set, copy it in
+a few rounds.`
+
+Warnings: there is no dialog to write. The warning is a `<Warning>` above the
+delete steps, in a delete phrasing from that surface file. Never quote the
+dialog.
+
+## Flow between sentences and paragraphs
+
+`Check your draft` in `teams/marketing/projects/brand-voice/voice.md` reads
+the passage out loud. On Help Center pages, keep changes light: a page that
+already works may only need a comma, a short connector, or two related
+sentences joined.
+
+- Keep an action and its result together when that reads more naturally. Use
+  `then`, `so`, `once`, or `if` only when the facts support that relationship.
+- Let each sentence pick up the thought before it. At a paragraph break,
+  check that the reader can follow the shift to an alternative, a
+  consequence, or the next part of the job. A heading or a clear change of
+  topic may already do that work.
+- Never put 3 or more bold labels in one sentence, or start every sentence the
+  same way (`Click ... Click ... Click ...`).
+- Leave clear, direct sentences alone. Don't add an introduction to every
+  section, a connector to every sentence, or a closing line to every
+  paragraph, and don't repeat a fact to make a transition.
 
 ## Lint
 

@@ -17,7 +17,7 @@ Write one article. One article, one job. If the section has no article map yet, 
 
 ### 1. Read the brief and the voice
 
-Read the article block in the brief. Read the core voice files (`voice.md`, `tone.md`, `mechanics.md`, and `naming.md` in `teams/marketing/projects/brand-voice/`, from the Shootstack workspace root), then `surfaces/help-centre.md` in full: what differs, where drift starts, and the standard phrasings you will copy into the draft. The brief holds structure only, so take every label from your own research. A label goes in the article because the reader clicks it.
+Read the article block in the brief. Read the core voice files (`voice.md`, `tone.md`, `mechanics.md`, and `naming.md` in `teams/marketing/projects/brand-voice/`, from the Shootstack workspace root), then `surfaces/help-centre.md` in full: what differs, and the delete and limit phrasings. Then read "Where drift starts" in `.agents/rules/help-guides.md` and the click-path phrasings in `.agents/rules/help-phrasings.md`, which you will copy into the draft. The brief holds structure only, so take every label from your own research. A label goes in the article because the reader clicks it.
 
 ### 2. Research the feature in code
 
@@ -31,7 +31,7 @@ Use only claims with a path. If the research cannot find a control, it does not 
 
 ### 3. Write
 
-Follow the shape in `.agents/rules/help-guides.md` and one existing article in the same group (or `guides/media-folders/overview.mdx`). Order H2s the way a photographer meets them: create, open, change, delete. Copy the standard phrasings from `help-centre.md`. Write the description, intro, and each H2 opener last, against "Where drift starts". Unverified detail gets `{/* TODO: ... */}` in place, never a guess.
+Follow the shape in `.agents/rules/help-guides.md` and one existing article in the same group (or `guides/media-folders/overview.mdx`). Order H2s the way a photographer meets them: create, open, change, delete. Copy the standard phrasings from `help-centre.md` and `help-phrasings.md`. Write the description, intro, and each H2 opener last, against "Where drift starts" in `help-guides.md`. Unverified detail gets `{/* TODO: ... */}` in place, never a guess.
 
 ### 4. Add screenshot placeholders
 
